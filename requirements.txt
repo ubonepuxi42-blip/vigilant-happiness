@@ -1,3 +1,2 @@
 aiogram>=3.7,<4.0
-aiosqlite>=0.20
 python-dotenv>=1.0
